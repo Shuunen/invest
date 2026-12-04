@@ -27,6 +27,7 @@ All notable changes to this project will be documented in this file.
 - Drop the redundant `onlyBuiltDependencies` from the pnpm workspace
 - Align the web manifest colors and the VS Code window colors on the theme color
 - Keep a single web app manifest, the PWA plugin no longer generates a second one
+- Update @testing-library/jest-dom to 8
 - Stop exporting types nothing else imports
 
 ## [0.13.0] - 2026-08-10
