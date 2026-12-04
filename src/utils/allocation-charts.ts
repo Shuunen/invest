@@ -61,7 +61,7 @@ const colorMap: Record<string, string> = {
   utilities: 'var(--color-green-700)',
 }
 
-export type AllocationChartEntry = {
+type AllocationChartEntry = {
   fill: string
   key: string
   label: string

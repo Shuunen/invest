@@ -1,7 +1,7 @@
 import { kebabCase } from 'es-toolkit'
 import { cn } from '../../utils/browser-styles.ts'
 
-export type NumberFieldProps = {
+type NumberFieldProps = {
   isHorizontal?: boolean
   label: string
   name: string

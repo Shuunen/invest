@@ -6,7 +6,7 @@ const suspiciousChangeThreshold = 0.2
 
 type Trend = 'almost-equal' | 'decreased-a-bit' | 'decreased-a-lot' | 'increased-a-bit' | 'increased-a-lot' | 'decreased-to-zero'
 
-export type TrendResult = {
+type TrendResult = {
   Icon: LucideIcon
   trend: Trend
   message: string

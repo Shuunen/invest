@@ -1,6 +1,6 @@
 import { kebabCase } from 'es-toolkit'
 
-export type CheckboxFieldProps = {
+type CheckboxFieldProps = {
   label: string
   name: string
   onChange: (value: boolean) => void

@@ -1,6 +1,6 @@
 import { kebabCase } from 'es-toolkit'
 
-export type TextareaFieldProps = {
+type TextareaFieldProps = {
   label: string
   name: string
   onChange: (value: string) => void

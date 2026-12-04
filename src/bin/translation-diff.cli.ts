@@ -47,7 +47,7 @@ type ExcelWorkbook = {
   getWorksheet: (name: string) => ExcelWorksheet | undefined
   xlsx: { readFile: (filePath: string) => Promise<void>; writeFile: (filePath: string) => Promise<void> }
 }
-export type ExcelJsModule = { Workbook: new () => ExcelWorkbook }
+type ExcelJsModule = { Workbook: new () => ExcelWorkbook }
 
 const excelJsCacheDir = path.join(homedir(), '.cache', 'invest-translation-diff')
 
