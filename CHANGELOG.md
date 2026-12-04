@@ -291,7 +291,7 @@ All notable changes to this project will be documented in this file.
 - Export button disabled condition updated: disabled only when both assets and portfolios are empty
 - Download filename now uses `ISO_TIME_START`/`ISO_TIME_END` constants for the time slice; removed `toLocaleString()` no-op
 
-### Fixed
+### Fixed in 0.2.0
 
 - `URL.revokeObjectURL` now deferred 100 ms after `anchor.click()` to prevent race with browser download pipeline
 - `addPortfolio` previously bypassed the `MAX_PORTFOLIOS` schema limit; now capped in the store
