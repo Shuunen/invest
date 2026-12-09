@@ -9,7 +9,7 @@
     "daisyui": "^5.7.50",
     "dexie": "^4.4.7",
     "es-toolkit": "^1.53.0",
-    "framer-motion": "^14.8.0",
+    "framer-motion": "^15.0.2",
     "lucide-react": "^1.64.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

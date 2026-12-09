@@ -15,6 +15,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Update `framer-motion` to 15
 - Generate the app icons from the logo with `build:assets`
 - Replace the VS Code oxc settings with a colour scheme to tell this project window apart
 - Move `tailwindcss` to the dev dependencies
