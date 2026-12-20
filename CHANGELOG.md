@@ -15,6 +15,9 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- Update the dependencies, `pnpm` to 12.30 and Node to 26.15, which also fixes the `vite` security advisory
+- Override `glob` to 15 to fix the audit advisories coming from `workbox-build`
+- Turn off the `vitest` padding lint rules, they conflict with the no empty lines rule of the tests
 - Update `framer-motion` to 15
 - Generate the app icons from the logo with `build:assets`
 - Replace the VS Code oxc settings with a colour scheme to tell this project window apart
