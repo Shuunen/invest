@@ -102,9 +102,9 @@ export function buildAllocationEntries(data: Allocation): AllocationChartEntry[]
  * Then sums the weighted allocation values across all entries.
  *
  * Treats undefined prices as 0. Returns empty allocations if totalValue is 0.
- * @param entries Portfolio entries (holdings)
- * @param assets Asset metadata (allocations, prices)
- * @param totalValue Total portfolio value (sum of all position values)
+ * @param entries - Portfolio entries (holdings)
+ * @param assets - Asset metadata (allocations, prices)
+ * @param totalValue - Total portfolio value (sum of all position values)
  * @returns Object with `geo` and `sector` allocations
  */
 export function computePortfolioWeightedAllocations(entries: PortfolioEntry[], assets: Asset[], totalValue: number): { geo: Allocation; sector: Allocation } {

@@ -55,7 +55,7 @@ export const AssetSchema = z.object({
   geoAllocation: z
     .record(z.string(), z.number())
     .refine((obj): obj is Partial<Record<Country, number>> => Object.keys(obj).every(key => knownCountries.has(key)), {
-      message: 'geoAllocation contains unknown country keys',
+      error: 'geoAllocation contains unknown country keys',
     })
     .default({}),
   /** True = dividends reinvested (accumulating), false = dividends distributed. */
@@ -84,7 +84,7 @@ export const AssetSchema = z.object({
   sectorAllocation: z
     .record(z.string(), z.number())
     .refine((obj): obj is Partial<Record<Sector, number>> => Object.keys(obj).every(key => knownSectors.has(key)), {
-      message: 'sectorAllocation contains unknown sector keys',
+      error: 'sectorAllocation contains unknown sector keys',
     })
     .default({}),
   /** Exchange ticker symbols. */

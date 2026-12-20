@@ -7,9 +7,9 @@ function countParam(value: number) {
 
 /**
  * Make a date readable for us, poor humans
- * @param input a date or a number of milliseconds
- * @param translate the translation function from useTranslation
- * @param isLong true to return a long version like "3 days" instead of "3d"
+ * @param input - a date or a number of milliseconds
+ * @param translate - the translation function from useTranslation
+ * @param isLong - true to return a long version like "3 days" instead of "3d"
  * @returns "1 minute", "4 months" or "1min", "4mon"
  * @example readableTime(3 * nbMsInDay, translate) // "3 days"
  * @example readableTime(3 * nbMsInDay, translate, false) // "3d"
