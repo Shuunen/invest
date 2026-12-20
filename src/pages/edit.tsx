@@ -32,7 +32,10 @@ function useConfirmAssetSave({ asset, form, navigate, onReset, onValidationError
     invariant(form, 'Expected form to be defined')
     invariant(asset, 'Expected asset to be defined')
     const result = buildAssetFromForm(form)
-    if ('errors' in result) return onValidationError(result.errors)
+    if ('errors' in result) {
+      onValidationError(result.errors)
+      return
+    }
     const initialForm = toFormState(asset)
     setInitialSnapshotForm(initialForm)
     setSnapshotForm(form)

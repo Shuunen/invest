@@ -1,5 +1,4 @@
 allowBuilds:
   bun: true
-minimumReleaseAgeExclude:
-  - framer-motion@15.0.2
-  - motion-dom@15.0.2
+overrides:
+  glob: ^15.0.9

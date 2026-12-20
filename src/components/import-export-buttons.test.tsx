@@ -169,7 +169,7 @@ describe('ImportExportButtons', () => {
     expect.hasAssertions()
     useAppStore.setState({ data: defaultAppData, isLoading: false, loadError: undefined })
     render(<ImportExportButtons />, { wrapper: TranslationProvider })
-    const fileInput = screen.getByTestId('file-input') as HTMLInputElement
+    const fileInput = screen.getByTestId<HTMLInputElement>('file-input')
     const clickSpy = vi.spyOn(fileInput, 'click')
     fireEvent.click(screen.getByTestId('import-button'))
     expect(clickSpy).toHaveBeenCalledWith()
@@ -179,7 +179,7 @@ describe('ImportExportButtons', () => {
     expect.hasAssertions()
     useAppStore.setState({ data: defaultAppData, isLoading: false, loadError: undefined })
     render(<ImportExportButtons />, { wrapper: TranslationProvider })
-    const fileInput = screen.getByTestId('file-input') as HTMLInputElement
+    const fileInput = screen.getByTestId<HTMLInputElement>('file-input')
     fireEvent.change(fileInput)
     useAppStore.setState({ data: defaultAppData, isLoading: false, loadError: undefined })
     render(<ImportExportButtons />, { wrapper: TranslationProvider })
@@ -196,7 +196,7 @@ describe('ImportExportButtons', () => {
     const errorSpy = vi.spyOn(toast, 'error').mockReturnValue('')
     useAppStore.setState({ data: defaultAppData, isLoading: false, loadError: undefined })
     render(<ImportExportButtons />, { wrapper: TranslationProvider })
-    const fileInput = screen.getByTestId('file-input') as HTMLInputElement
+    const fileInput = screen.getByTestId<HTMLInputElement>('file-input')
     const file = new File(['not valid json {{'], 'bad.json', { type: 'application/json' })
     await userEvent.upload(fileInput, file)
     await waitFor(() => {
